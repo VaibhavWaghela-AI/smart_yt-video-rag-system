@@ -1,0 +1,13 @@
+**Answer to User's Question:**
+
+The topic of Props in React is discussed in video number **23**, timestamp **1218.0** to **1270.0**.
+
+**Key Points on Props in React:**
+
+* Props are short for "Properties"
+* In JavaScript, when creating an object, you define key-value pairs, which is similar to how props work
+* Props allow you to pass information from a parent component to its child components
+* Props can be used to customize the behavior of a reusable component
+* Props are not stored in the state and cannot be changed by the child component directly
+
+These technical details summarize the concept of Props in React, including their purpose, definition, and usage.

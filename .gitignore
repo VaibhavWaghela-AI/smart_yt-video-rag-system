@@ -1,0 +1,18 @@
+# Ignore Heavy Media Folders
+videos/
+audios/
+
+# Ignore auto-generated chunk and audio processing folders
+chunks/
+chunks_merged/
+
+# Ignore large ML embedding files (unless yours is under 100MB and you specifically want it uploaded)
+*.joblib
+
+# Ignore VS Code temp files
+tempCodeRunnerFile.py
+
+# Python standard ignores
+__pycache__/
+*.pyc
+.env
